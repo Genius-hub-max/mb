@@ -5,7 +5,7 @@
 ---
 
 ### **Opening (15 seconds)**
-
+ijiljkjh
 **Problem Statement:**
 > "In India, families overpay 300% for medicines because they don't know about cheaper generic alternatives. A diabetic patient paying ₹850 for brand Lisinopril could get the same medicine for just ₹120 - that's ₹730 saved per month, or ₹8,760 per year!"
 
