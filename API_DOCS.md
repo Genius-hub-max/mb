@@ -4,7 +4,7 @@ Base URL: `http://localhost:8000/api`
 
 ## Authentication
 
-Currently using mock authentication for demo. Production will use JWT tokens.
+Currently using mock authentication for demo. Production wklm;s;apaill use JWT tokens.
 
 ```
 Authorization: Bearer <token>
